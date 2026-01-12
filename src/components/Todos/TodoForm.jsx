@@ -20,7 +20,7 @@ function TodoForm({ addTodo }) {
 					value={inputText}
 					onChange={(e) => setInputText(e.target.value)}
 				/>
-				<Button />
+				<Button type="submit">Submit</Button>
 			</form>
 		</div>
 	);

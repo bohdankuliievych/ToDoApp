@@ -1,9 +1,16 @@
 import styles from "./Button.module.css";
 
-function Button() {
+function Button(props) {
+	const { onClick, children, title, disabled = false } = props;
 	return (
-		<button type="submit" className={styles.btn}>
-			Submit
+		<button
+			{...props}
+			onClick={onClick}
+			title={title}
+			disabled={disabled}
+			className={styles.button}
+		>
+			{children}
 		</button>
 	);
 }

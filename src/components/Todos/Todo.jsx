@@ -5,7 +5,7 @@ import styles from "./Todo.module.css";
 function Todo({ todo, deleteTodo, toggleTodo }) {
 	return (
 		<li
-			className={`${styles.todo}${
+			className={`${styles.todo} ${
 				todo.isCompleted ? styles.completedTodo : ""
 			}`}
 		>
