@@ -1,6 +1,6 @@
 import { useState } from "react";
-import Button from "../UI/Button";
 import styles from "./TodoForm.module.css";
+import Button from "../UI/Button";
 
 function TodoForm({ addTodo }) {
 	const [inputText, setInputText] = useState("");
